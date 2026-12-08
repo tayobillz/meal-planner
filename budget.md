@@ -1,2 +1,2 @@
 # Budget
-Weekly food budget: 500 naira
+Weekly food budget: 5000 naira

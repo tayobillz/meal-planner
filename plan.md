@@ -2,4 +2,5 @@
 
 Monday: Jollof rice
 Tuesday: Beans and plantain
-Wednesday: Yam and Fried eggs 
+Wednesday: Yam and Fried eggs
+Thursday: Moi moi and pap

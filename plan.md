@@ -1,6 +1,6 @@
 # Weekly Meal Plan
 
 Monday: Jollof rice
-Tuesday: Beans and plantain
+# Weekly Meal Plan - Family Week
 Wednesday: Yam and Fried eggs
 Thursday: Moi moi and pap
